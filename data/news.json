@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T11:46:08.420635+00:00",
+  "generatedAt": "2027-01-02T12:40:29.219279+00:00",
   "collectionIntervalMinutes": 15,
   "sources": [
     {
@@ -10,7 +10,7 @@
     {
       "source": "BBC Sport",
       "ok": true,
-      "count": 7
+      "count": 6
     },
     {
       "source": "The Guardian",
@@ -19,10 +19,59 @@
     },
     {
       "source": "Get French Football News",
-      "ok": false
+      "ok": true,
+      "count": 4
     }
   ],
   "items": [
+    {
+      "id": "https://www.getfootballnewsfrance.com/2027/feature-why-mark-mckenzies-exit-could-be-a-killer-blow-for-toulouse/",
+      "title": "FEATURE | Why Mark McKenzie’s exit could be a killer blow for Toulouse",
+      "summary": "While we’re still three games away from the official halfway point of the 2026/27 Ligue 1 season, the campaign has reached its de facto midpoint, with the French top flight…",
+      "link": "https://www.getfootballnewsfrance.com/2027/feature-why-mark-mckenzies-exit-could-be-a-killer-blow-for-toulouse/",
+      "pubDate": "2027-01-02T10:51:11+00:00",
+      "source": "Get French Football News",
+      "status": "À vérifier",
+      "verified": false,
+      "approved": false,
+      "rejected": false
+    },
+    {
+      "id": "https://www.getfootballnewsfrance.com/2027/official-rc-lens-terminate-franjo-ivanovics-loan-move/",
+      "title": "Official | RC Lens terminate Franjo Ivanovic’s loan move",
+      "summary": "Franjo Ivanovic’s (23) loan move to RC Lens has been cut short, prompting the Croatian international to return to parent club SL Benfica, both clubs have announced. Ivanovic made a…",
+      "link": "https://www.getfootballnewsfrance.com/2027/official-rc-lens-terminate-franjo-ivanovics-loan-move/",
+      "pubDate": "2027-01-01T20:41:12+00:00",
+      "source": "Get French Football News",
+      "status": "À vérifier",
+      "verified": false,
+      "approved": false,
+      "rejected": false
+    },
+    {
+      "id": "https://www.getfootballnewsfrance.com/2027/as-roma-loanee-robinio-vaz-to-leave-hull-city/",
+      "title": "AS Roma loanee Robinio Vaz to leave Hull City",
+      "summary": "AS Roma loanee Robinio Vaz (19) is expected to leave Hull City FC during the 2027 winter transfer window, according to Foot Mercato. Hull City manager Sergej Jakirovic revealed on…",
+      "link": "https://www.getfootballnewsfrance.com/2027/as-roma-loanee-robinio-vaz-to-leave-hull-city/",
+      "pubDate": "2027-01-01T20:22:00+00:00",
+      "source": "Get French Football News",
+      "status": "À vérifier",
+      "verified": false,
+      "approved": false,
+      "rejected": false
+    },
+    {
+      "id": "https://www.getfootballnewsfrance.com/2027/psg-target-kenan-yildiz-rejects-arsenal-move/",
+      "title": "PSG target Kenan Yildiz rejects Arsenal move",
+      "summary": "Juventus winger Kenan Yildiz (21) favours a move to PSG rather than joining Arsenal, according to Foot Mercato. The Türkiye international striker is courted by the back-to-back UEFA Champions League…",
+      "link": "https://www.getfootballnewsfrance.com/2027/psg-target-kenan-yildiz-rejects-arsenal-move/",
+      "pubDate": "2027-01-01T19:56:36+00:00",
+      "source": "Get French Football News",
+      "status": "À vérifier",
+      "verified": false,
+      "approved": false,
+      "rejected": false
+    },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/cwm225yv557eo?at_medium=RSS&at_campaign=rss",
       "title": "All done deals from January 2027",
@@ -54,18 +103,6 @@
       "link": "https://www.theguardian.com/football/2026/dec/31/everton-bid-29m-roberto-fernandez-trigger-espanyol-buyout-clause",
       "pubDate": "2026-12-31T21:00:19+00:00",
       "source": "The Guardian",
-      "status": "À vérifier",
-      "verified": false,
-      "approved": false,
-      "rejected": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss",
-      "title": "Everton to open talks with Espanyol striker Fernandez",
-      "summary": "Espanyol have granted Everton permission to speak with striker Roberto Fernandez about a transfer in January.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-31T20:03:49+00:00",
-      "source": "BBC Sport",
       "status": "À vérifier",
       "verified": false,
       "approved": false,
